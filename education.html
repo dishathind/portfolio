@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Disha's Education - University and School Details">
+    <meta name="keywords" content="Education, University, School, BCA">
+    
+    <title>Education - Disha's Portfolio</title>
+    
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+        <p>Loading Page...</p>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">D</span>isha
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-page="home">Home</a></li>
+                <li><a href="about.html" class="nav-link" data-page="about">About</a></li>
+                <li><a href="education.html" class="nav-link active" data-page="education">Education</a></li>
+                <li><a href="skills.html" class="nav-link" data-page="skills">Skills</a></li>
+                <li><a href="internship.html" class="nav-link" data-page="internship">Internship</a></li>
+                <li><a href="projects.html" class="nav-link" data-page="projects">Projects</a></li>
+                <li><a href="gallery.html" class="nav-link" data-page="gallery">Gallery</a></li>
+                <li><a href="resume.html" class="nav-link" data-page="resume">Resume</a></li>
+                <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
+            </ul>
+
+            <div class="theme-toggle" id="themeToggle">
+                <span class="theme-icon">🌙</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <main class="page-content">
+        <!-- Header Section -->
+        <section class="page-header">
+            <div class="header-content">
+                <h1 class="page-title slide-down">My Education</h1>
+                <p class="page-subtitle slide-up">My academic journey and milestones</p>
+            </div>
+        </section>
+
+        <!-- Education Timeline -->
+        <section class="education-section">
+            <div class="container">
+                <div class="timeline">
+                    <!-- University Education -->
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-marker">📚</div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date">2024 - 2027</div>
+                            <h3>Bachelor of Computer Application (BCA)</h3>
+                            <div class="education-details">
+                                <div class="detail-item">
+                                    <strong>University:</strong>
+                                    <p>I.K Gujral Punjab Technical University</p>
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Institute:</strong>
+                                    <p>Gursewa Institute of Science and Technology</p>
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Location:</strong>
+                                    <p>Panam, Jalandhar-Kapurthala Highway, Kapurthala</p>
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Current Semester:</strong>
+                                    <p>5th Semester</p>
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Roll Number:</strong>
+                                    <p>2460255</p>
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Batch:</strong>
+                                    <p>2024 - 2027</p>
+                                </div>
+                            </div>
+                            <div class="timeline-badge">Current</div>
+                        </div>
+                    </div>
+
+                    <!-- Senior Secondary Education -->
+                    <div class="timeline-item fade-in" style="animation-delay: 0.2s;">
+                        <div class="timeline-marker">🎓</div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date">2023</div>
+                            <h3>Senior Secondary (+2)</h3>
+                            <div class="education-details">
+                                <div class="detail-item">
+                                    <strong>School:</strong>
+                                    <p>Government Senior Secondary School</p>
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Location:</strong>
+                                    <p>Garhshankar, Punjab</p>
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Stream:</strong>
+                                    <p>Commerce</p>
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Year Completed:</strong>
+                                    <p>2023</p>
+                                </div>
+                            </div>
+                            <div class="timeline-badge">Completed</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subjects and Courses -->
+                <section class="subjects-section">
+                    <h2 class="section-title slide-down">Key Courses & Subjects</h2>
+                    <div class="courses-grid">
+                        <div class="course-card glass-card slide-up">
+                            <div class="course-icon">💻</div>
+                            <h4>Object Oriented Programming</h4>
+                            <p>Advanced concepts in OOP using Java and Python</p>
+                        </div>
+                        <div class="course-card glass-card slide-up" style="animation-delay: 0.1s;">
+                            <div class="course-icon">🗄️</div>
+                            <h4>Database Management</h4>
+                            <p>SQL, MySQL, and Database Design principles</p>
+                        </div>
+                        <div class="course-card glass-card slide-up" style="animation-delay: 0.2s;">
+                            <div class="course-icon">🌐</div>
+                            <h4>Web Technologies</h4>
+                            <p>HTML5, CSS3, JavaScript, and Responsive Design</p>
+                        </div>
+                        <div class="course-card glass-card slide-up" style="animation-delay: 0.3s;">
+                            <div class="course-icon">🔐</div>
+                            <h4>Data Security</h4>
+                            <p>Cryptography and Information Security</p>
+                        </div>
+                        <div class="course-card glass-card slide-up" style="animation-delay: 0.4s;">
+                            <div class="course-icon">📊</div>
+                            <h4>Data Structures</h4>
+                            <p>Algorithms, Arrays, Trees, Graphs, and Sorting</p>
+                        </div>
+                        <div class="course-card glass-card slide-up" style="animation-delay: 0.5s;">
+                            <div class="course-icon">⚙️</div>
+                            <h4>Operating Systems</h4>
+                            <p>Process Management and System Architecture</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Achievements -->
+                <section class="achievements-section">
+                    <h2 class="section-title slide-down">Academic Achievements</h2>
+                    <div class="achievements-list">
+                        <div class="achievement-item glass-card slide-up">
+                            <div class="achievement-icon">🏆</div>
+                            <div class="achievement-text">
+                                <h4>Consistent Academic Performance</h4>
+                                <p>Maintaining strong academic records throughout the program</p>
+                            </div>
+                        </div>
+                        <div class="achievement-item glass-card slide-up" style="animation-delay: 0.1s;">
+                            <div class="achievement-icon">⭐</div>
+                            <div class="achievement-text">
+                                <h4>Active Participation</h4>
+                                <p>Regular participation in seminars and technical workshops</p>
+                            </div>
+                        </div>
+                        <div class="achievement-item glass-card slide-up" style="animation-delay: 0.2s;">
+                            <div class="achievement-icon">🎯</div>
+                            <div class="achievement-text">
+                                <h4>Project Excellence</h4>
+                                <p>Successful completion of multiple academic projects</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Social Media</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon" title="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-icon" title="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:dishakk490@gmail.com" class="social-icon" title="Email">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>Email: dishakk490@gmail.com</p>
+                <p>Location: Garhshankar, Punjab</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Disha | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M7 14l5-5 5 5z"/>
+        </svg>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="theme.js"></script>
+    <script src="animation.js"></script>
+</body>
+</html>
